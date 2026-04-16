@@ -1,0 +1,39 @@
+# 🔹 Virtual Environment
+venv/
+env/
+ENV/
+
+# 🔹 Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Jupyter Notebook
+.ipynb_checkpoints/
+
+# 🔹 Environment Variables
+.env
+
+# 🔹 Data Files (optional - keep processed if needed)
+data/raw/
+data/interim/
+
+# 🔹 Output Files (generated images, reports)
+outputs/
+
+# 🔹 Logs
+*.log
+
+# 🔹 OS Files
+.DS_Store
+Thumbs.db
+
+# 🔹 VS Code
+.vscode/
+
+# 🔹 PyCharm
+.idea/
+
+# 🔹 System Files
+*.swp
